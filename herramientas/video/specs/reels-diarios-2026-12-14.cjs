@@ -1,5 +1,5 @@
 // Reels diarios añadidos el 11 de diciembre de 2026: Ed pide como mínimo un reel cada día.
-// Lunes 14 misión y visión, miércoles 16 valores, jueves 17 lo que no se ve, viernes 18 para quién es.
+// Lunes 14 misión y visión, miércoles 16 valores, jueves 17 lo que no se ve, viernes 18 para quién es, domingo 20 los diez minutos antes de la sesión.
 const XF = 0.45, O = 0.5, LEAD = 0.15;
 function scenes(cards, starts, voiceEnd, tail = 1.8) {
   const st = starts.map((v, i) => (i === 0 ? 0 : O + v - LEAD));
@@ -34,4 +34,10 @@ module.exports = {
     { type: "card", theme: "petroleo", label: "Si pasas consulta", title: "Para quien ya tiene años de notas", sub: "Y no quiere empezar de cero." },
     { type: "outro", line: "Si te reconoces, pide acceso en fragora.health/preacceso" },
   ], [0, 1.52, 6.32, 9.6, 13.48], 17.12),
+  r20: scenes([
+    { type: "card", theme: "petroleo", label: "Antes de la sesión", title: "Faltan diez minutos para tu próxima sesión" },
+    { type: "card", theme: "arena", label: "Antes de la sesión", title: "Ese rato es para tu paciente", sub: "Para releer lo que quedó abierto y entrar con calma." },
+    { type: "card", theme: "claro", label: "Antes de la sesión", title: "La agenda, los cobros y las facturas, que los lleve frágora" },
+    { type: "outro", line: "Pide acceso en fragora.health/preacceso" },
+  ], [0, 2.68, 7.8, 11.8], 14.32),
 };
